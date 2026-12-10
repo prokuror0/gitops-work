@@ -32,7 +32,7 @@ spec:
       containers:
         - name: alerts
           # тег заменяет бот CI после каждой сборки (SHA коммита)
-          image: ghcr.io/prokuror0/alerts:bootstrap
+          image: ghcr.io/prokuror0/alerts:a250cfc0df1c599ed519c4ea8de2899636e8ee9f
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8092
