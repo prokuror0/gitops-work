@@ -1,0 +1,18 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: alerts
+  namespace: gitops12
+  labels:
+    app: alerts
+    org.bstu.course: RSIOT
+    org.bstu.variant: "12"
+    org.bstu.slug: "230269-v12"
+spec:
+  type: ClusterIP
+  selector:
+    app: alerts
+  ports:
+    - name: http
+      port: 8092
+      targetPort: 8092
