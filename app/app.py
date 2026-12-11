@@ -12,7 +12,7 @@ STU_VARIANT = os.getenv("STU_VARIANT", "12")
 HOSTNAME = socket.gethostname()
 
 # Это поле меняем в эксперименте «полный путь коммита»: "alerts v1" -> "alerts v2"
-MESSAGE = "alerts v1"
+MESSAGE = "alerts v2"
 
 ALERTS = [
     {"id": 1, "device": "thermo-01", "type": "temperature", "level": "warning", "value": 31.5},
